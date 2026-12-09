@@ -199,5 +199,5 @@ Guide complet : **[docs/developpement.md](docs/developpement.md)**.
 
 ## Licence
 
-Distribué sous licence [MIT](LICENSE) © 2026 **TOUFATECH**.
+Distribué sous licence [MIT](LICENSE) © 2025-2026 **TOUFATECH**.
 Les polices (Archivo, Inter, Outfit) et le lecteur hls.js sont distribués sous leurs propres licences, jointes à côté de leurs fichiers dans `public/`.
